@@ -1,0 +1,6 @@
+total 12
+drwxrwxr-x 2 vboxuser vboxuser 4096 Apr 14 17:11 .
+drwxrwxr-x 9 vboxuser vboxuser 4096 Apr 14 17:11 ..
+-rw-rw-r-- 1 vboxuser vboxuser    0 Apr 14 17:11 cao.txt
+-rw-rw-r-- 1 vboxuser vboxuser    0 Apr 14 17:11 jo.txt
+-rw-rw-r-- 1 vboxuser vboxuser 3000 Apr 14 17:11 poklapanje.txt

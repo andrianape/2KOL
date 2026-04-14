@@ -1,0 +1,6 @@
+total 24
+drwxrwxr-x 2 vboxuser vboxuser 4096 Apr 13 21:51 .
+drwxrwxr-x 6 vboxuser vboxuser 4096 Apr 13 21:50 ..
+-rw-rw-r-- 1 vboxuser vboxuser 8383 Apr 13 21:50 a.txt
+-rw-rw-r-- 1 vboxuser vboxuser 3000 Apr 13 21:50 b.txt
+-rw-rw-r-- 1 vboxuser vboxuser    0 Apr 13 21:51 c.txt
